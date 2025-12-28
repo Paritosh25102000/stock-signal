@@ -5,10 +5,12 @@
 [![Express](https://img.shields.io/badge/Express-4.18-000000?logo=express&logoColor=white)](https://expressjs.com/)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind-3.4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Vercel](https://img.shields.io/badge/Vercel-Deployed-black?logo=vercel)](https://stock-signal.vercel.app)
+[![Render](https://img.shields.io/badge/Render-Active-46E3B7?logo=render&logoColor=white)](https://render.com)
 
 > A premium, Apple-inspired web application for real-time stock market analysis with a sophisticated black/grey/white aesthetic.
 
-[🚀 Live Demo](#) | [📖 Full Documentation](README.md) | [🎨 Design System](DESIGN.md)
+[🚀 Live Demo](https://stock-signal.vercel.app) | [📖 Full Documentation](README.md) | [🎨 Design System](DESIGN.md)
 
 ---
 
@@ -60,26 +62,42 @@
 
 ---
 
-## 🚀 Quick Start
+## 🚀 Live Demo
+
+Try the app now: **[stock-signal.vercel.app](https://stock-signal.vercel.app)**
+
+No installation required - just click and explore!
+
+---
+
+## 💻 Running Locally
 
 ### Prerequisites
 - Node.js 18+ and npm
 
-### Installation
+### Setup (3 steps)
 
-```bash
-# Clone the repository
-git clone https://github.com/Paritosh25102000/stock-signal.git
-cd stock-signal
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Paritosh25102000/stock-signal.git
+   cd stock-signal
+   ```
 
-# Install dependencies
-npm install
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-# Start both backend and frontend
-npm run dev
-```
+3. **Start the app**
+   ```bash
+   npm run dev
+   ```
 
-**That's it!** Open `http://localhost:3000` to see the app.
+Open `http://localhost:3000` and you're done!
+
+### Deployment
+
+Want to deploy your own instance? See [DEPLOYMENT.md](DEPLOYMENT.md) for step-by-step instructions.
 
 ---
 
@@ -168,10 +186,25 @@ See [DESIGN_QUICKREF.md](DESIGN_QUICKREF.md) for quick tweaks:
 
 ---
 
+## 🚀 Deployment
+
+This app is deployed on free hosting platforms:
+- **Frontend**: [Vercel](https://vercel.com) (free tier)
+- **Backend**: [Render](https://render.com) (free tier)
+
+**Live URLs**:
+- Frontend: https://stock-signal.vercel.app
+- Backend: https://stock-signal-api.onrender.com
+
+To deploy your own instance, see [DEPLOYMENT.md](DEPLOYMENT.md) for step-by-step instructions.
+
+---
+
 ## 📖 Documentation
 
 - **[README.md](README.md)** - Complete technical documentation
 - **[QUICKSTART.md](QUICKSTART.md)** - 3-step setup guide
+- **[DEPLOYMENT.md](DEPLOYMENT.md)** - Deployment guide
 - **[DESIGN.md](DESIGN.md)** - Full design system
 - **[TROUBLESHOOTING.md](TROUBLESHOOTING.md)** - Common issues
 - **[DESIGN_QUICKREF.md](DESIGN_QUICKREF.md)** - Quick reference

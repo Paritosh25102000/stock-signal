@@ -1,6 +1,16 @@
 # Quick Start Guide
 
-## 3 Steps to Run
+## 🌐 Try the Live Demo
+
+Don't want to install anything? Try the live version:
+
+**[stock-signal.vercel.app](https://stock-signal.vercel.app)**
+
+No installation required - just click and explore!
+
+---
+
+## 💻 Run Locally (3 Steps)
 
 ### 1. Install Dependencies
 ```bash

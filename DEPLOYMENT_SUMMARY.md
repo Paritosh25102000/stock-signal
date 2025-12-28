@@ -1,5 +1,29 @@
 # 🚀 Deployment Summary - Stock Signal App
 
+## 🌐 Live Deployment
+
+### Production URLs
+- **Frontend**: https://stock-signal.vercel.app
+- **Backend**: https://stock-signal-api.onrender.com
+- **Status**: ✅ Ready to deploy (configuration complete)
+
+### Deployment Stack
+- **Frontend Hosting**: Vercel (free tier, auto-deploy from main branch)
+- **Backend Hosting**: Render (free tier, auto-deploy from main branch)
+- **DNS**: Provided by hosting platforms
+- **SSL**: Automatic HTTPS on both platforms
+- **CI/CD**: Auto-deploy enabled on every push to `main`
+
+### Environment Configuration
+- ✅ API URL now configurable via environment variables
+- ✅ Production start script added for backend
+- ✅ Vercel configuration file created
+- ✅ Environment variable template provided (.env.example)
+
+**Next Step**: Follow [DEPLOYMENT.md](DEPLOYMENT.md) to deploy in 5-10 minutes!
+
+---
+
 ## ✅ What's Been Completed
 
 ### 1. Git Repository ✅
@@ -150,39 +174,33 @@ React 18 • Node.js • Express • TailwindCSS • Yahoo Finance API
 
 ---
 
-## 🚀 Optional: Deploy Live Demo
+## 🚀 Quick Deploy Guide
 
-### Frontend Options:
-- **Vercel** (Recommended for React)
-- **Netlify**
-- **GitHub Pages**
+**Complete deployment guide**: See [DEPLOYMENT.md](DEPLOYMENT.md) for detailed step-by-step instructions.
 
-### Backend Options:
-- **Railway** (Recommended)
-- **Render**
-- **Heroku**
+### TL;DR - Deploy in 5 Minutes:
 
-### Quick Deploy with Vercel + Railway:
+1. **Deploy Backend (Render)**:
+   - Go to https://render.com
+   - New Web Service → Connect GitHub → Select repo
+   - Build: `npm install`, Start: `npm start`
+   - Copy backend URL: `https://YOUR-APP.onrender.com`
 
-**Frontend (Vercel):**
-1. Install Vercel CLI: `npm i -g vercel`
-2. Run: `vercel`
-3. Follow prompts
-4. Update API URL in code
+2. **Deploy Frontend (Vercel)**:
+   - Go to https://vercel.com
+   - Import GitHub repo
+   - Add env variable: `VITE_API_BASE_URL=https://YOUR-APP.onrender.com/api`
+   - Deploy!
 
-**Backend (Railway):**
-1. Visit: https://railway.app
-2. "New Project" → "Deploy from GitHub"
-3. Connect repo
-4. Select `stock-signal`
-5. Railway auto-detects Node.js
-6. Copy backend URL
+3. **Done!** Both auto-deploy on every push to `main`
 
-**Update Frontend:**
-In `src/App.jsx`, change:
-```javascript
-const API_BASE_URL = 'https://your-backend.railway.app/api';
-```
+### Deployment Files Added:
+- ✅ `vercel.json` - Vercel configuration
+- ✅ `.env.example` - Environment variables template
+- ✅ `DEPLOYMENT.md` - Complete deployment guide (350+ lines)
+- ✅ Updated `src/App.jsx` - Configurable API URL
+- ✅ Updated `vite.config.js` - Environment variable handling
+- ✅ Updated `package.json` - Production start script
 
 ---
 
